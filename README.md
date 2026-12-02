@@ -287,11 +287,11 @@
         <a href="https://github.com/northeast250">northeast250</a>
     </td>
     <td align="center">
-        <a href="https://github.com/zhaocc1106">
-            <img src="https://avatars2.githubusercontent.com/u/26559935" width="100px;" alt="zhaocc1106"/>
+        <a href="https://github.com/JohnParken">
+            <img src="https://avatars2.githubusercontent.com/u/20894282" width="100px;" alt="JohnParken"/>
         </a>
         <br />
-        <a href="https://github.com/zhaocc1106">zhaochaochao</a>
+        <a href="https://github.com/JohnParken">yanwuyue</a>
     </td>
   </tr>
 </table>
